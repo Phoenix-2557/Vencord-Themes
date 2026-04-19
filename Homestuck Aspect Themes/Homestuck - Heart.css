@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Heart
+ * @description Heart Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Heart
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --heart-deep-0: #1a0810;
+    --heart-deep-1: #2a0c18;
+    --heart-deep-2: #14060c;
+
+    --heart-primary: #55142a;
+    --heart-secondary: #bd1864;
+    --heart-soft: #ff6aa3;
+
+    --heart-aura: rgba(189, 24, 100, 0.15);
+
+    --text-0: var(--heart-deep-1);
+    --text-1: #ffeaf2;
+    --text-2: #ffd0e1;
+    --text-3: #ff9fc2;
+    --text-4: #c46a8b;
+    --text-5: #6a3a4a;
+
+    --bg-1: var(--heart-deep-1);
+    --bg-2: var(--heart-deep-2);
+    --bg-3: var(--heart-deep-0);
+    --bg-4: #14060c;
+
+    --hover: rgba(189, 24, 100, 0.10);
+    --active: rgba(255, 106, 163, 0.14);
+    --active-2: rgba(255, 106, 163, 0.20);
+
+    --accent-1: var(--heart-soft);
+    --accent-2: var(--heart-primary);
+    --accent-3: var(--heart-primary);
+    --accent-4: var(--heart-secondary);
+    --accent-5: var(--heart-secondary);
+
+    --accent-new: var(--heart-primary);
+
+    --online: #ff6aa3;
+    --dnd: #c04a6a;
+    --idle: #c9a26a;
+    --streaming: #bd1864;
+    --offline: #2a1a20;
+
+    --border-light: rgba(189, 24, 100, 0.12);
+    --border: rgba(189, 24, 100, 0.18);
+    --border-hover: rgba(255, 106, 163, 0.35);
+}

@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Life
+ * @description Life Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Life
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --life-deep-0: #0f1a08;
+    --life-deep-1: #1c2a10;
+    --life-deep-2: #121c0b;
+
+    --life-primary: #72eb34;
+    --life-secondary: #a49787;
+    --life-soft: #c9ffb3;
+
+    --life-aura: rgba(114, 235, 52, 0.15);
+
+    --text-0: var(--life-deep-1);
+    --text-1: #efffe7;
+    --text-2: #d6f7c9;
+    --text-3: #b6d8a8;
+    --text-4: #7fa679;
+    --text-5: #4a5f48;
+
+    --bg-1: var(--life-deep-1);
+    --bg-2: var(--life-deep-2);
+    --bg-3: var(--life-deep-0);
+    --bg-4: #121c0b;
+
+    --hover: rgba(114, 235, 52, 0.10);
+    --active: rgba(164, 151, 135, 0.14);
+    --active-2: rgba(114, 235, 52, 0.20);
+
+    --accent-1: var(--life-soft);
+    --accent-2: var(--life-primary);
+    --accent-3: var(--life-primary);
+    --accent-4: var(--life-secondary);
+    --accent-5: var(--life-secondary);
+
+    --accent-new: var(--life-primary);
+
+    --online: #72eb34;
+    --dnd: #c96b6b;
+    --idle: #c9b46a;
+    --streaming: #72eb34;
+    --offline: #2a2a2a;
+
+    --border-light: rgba(114, 235, 52, 0.12);
+    --border: rgba(114, 235, 52, 0.18);
+    --border-hover: rgba(114, 235, 52, 0.35);
+}

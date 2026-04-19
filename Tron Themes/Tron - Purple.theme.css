@@ -1,0 +1,159 @@
+/**
+ * @name Tron: Legacy 2.0 - Purple
+ * @description Midnight theme rebuilt with Tron Legacy purple color system
+ * @author refact0r + Asteria
+ * @version 2.0.0-tron-purple
+ */
+
+/* ========================= */
+/* BASE IMPORTS              */
+/* ========================= */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+/* ========================= */
+/* FONT + LAYOUT SETTINGS    */
+/* ========================= */
+
+body {
+
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+
+    --gap: 12px;
+    --divider-thickness: 4px;
+    --border-thickness: 2px;
+    --border-hover-transition: 0.2s ease;
+
+    --animations: on;
+    --list-item-transition: 0.2s ease;
+    --dms-icon-svg-transition: 0.4s ease;
+
+    --top-bar-height: var(--gap);
+    --top-bar-button-position: titlebar;
+    --top-bar-title-position: off;
+    --subtle-top-bar-title: off;
+
+    --custom-window-controls: off;
+    --window-control-size: 14px;
+
+    --custom-dms-icon: off;
+    --custom-dms-background: off;
+
+    --background-image: off;
+
+    --panel-blur: off;
+    --blur-amount: 12px;
+
+    --small-user-panel: on;
+    --unrounding: on;
+
+    --custom-spotify-bar: on;
+    --ascii-titles: on;
+    --ascii-loader: system24;
+
+    --panel-labels: on;
+    --label-color: var(--text-muted);
+    --label-font-weight: 500;
+}
+
+/* ========================= */
+/* TRON PURPLE COLOR SYSTEM  */
+/* ========================= */
+
+:root {
+
+    --colors: on;
+
+    /* BACKGROUNDS */
+    --tron-bg-0: #0a0f14;
+    --tron-bg-1: #0f1922;
+    --tron-bg-2: #061018;
+
+    /* PURPLE ACCENTS */
+    --tron-primary: #b100ff;
+    --tron-accent: #d17bff;
+    --tron-soft: #e6c3ff;
+
+    /* GLOW */
+    --tron-glow: rgba(177, 0, 255, 0.55);
+
+    /* TEXT */
+    --text-0: var(--tron-bg-1);
+    --text-1: #f2e6ff;
+    --text-2: #e6c3ff;
+    --text-3: #d0a8ff;
+    --text-4: #a67bc7;
+    --text-5: #6c4a85;
+
+    /* BACKGROUNDS */
+    --bg-1: #14101a;
+    --bg-2: #100c14;
+    --bg-3: #0c0810;
+    --bg-4: var(--tron-bg-0);
+
+    --hover: rgba(177, 0, 255, 0.08);
+    --active: rgba(177, 0, 255, 0.16);
+    --active-2: rgba(177, 0, 255, 0.22);
+    --message-hover: var(--hover);
+
+    /* ACCENTS */
+    --accent-1: var(--tron-soft);
+    --accent-2: var(--tron-primary);
+    --accent-3: var(--tron-primary);
+    --accent-4: var(--tron-accent);
+    --accent-5: var(--tron-accent);
+
+    --accent-new: var(--tron-primary);
+
+    /* STATUS */
+    --online: var(--tron-primary);
+    --dnd: #ff4d6d;
+    --idle: #ffd166;
+    --streaming: var(--tron-accent);
+    --offline: #2a1a33;
+
+    /* BORDERS (unchanged structure) */
+    --border-light: rgba(177, 0, 255, 0.10);
+    --border: rgba(177, 0, 255, 0.18);
+    --border-hover: rgba(177, 0, 255, 0.45);
+    --button-border: rgba(177, 0, 255, 0.15);
+}
+
+/* ========================= */
+/* GLOW EFFECTS              */
+/* ========================= */
+
+button,
+[class*="icon"],
+[class*="interactive"] {
+    filter: drop-shadow(0 0 4px rgba(177, 0, 255, 0.35));
+}
+
+button:hover,
+[class*="icon"]:hover,
+[class*="interactive"]:hover {
+    filter: drop-shadow(0 0 6px rgba(209, 123, 255, 0.65));
+}
+
+/* ========================= */
+/* BACKGROUND FIX            */
+/* ========================= */
+
+.visual-refresh .bg__960e4,
+.visual-refresh .container__01ae2 {
+    background: var(--tron-bg-0);
+}

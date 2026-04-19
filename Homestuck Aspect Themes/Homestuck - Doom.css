@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Doom
+ * @description Doom Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Doom
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --doom-deep-0: #000000;
+    --doom-deep-1: #0b1208;
+    --doom-deep-2: #050805;
+
+    --doom-primary: #306800;
+    --doom-secondary: #000000;
+    --doom-soft: #4a7a2a;
+
+    --doom-aura: rgba(48, 104, 0, 0.15);
+
+    --text-0: var(--doom-deep-1);
+    --text-1: #e6e6e6;
+    --text-2: #cfcfcf;
+    --text-3: #9a9a9a;
+    --text-4: #666666;
+    --text-5: #3a3a3a;
+
+    --bg-1: var(--doom-deep-1);
+    --bg-2: var(--doom-deep-2);
+    --bg-3: var(--doom-deep-0);
+    --bg-4: #050805;
+
+    --hover: rgba(48, 104, 0, 0.10);
+    --active: rgba(74, 122, 42, 0.14);
+    --active-2: rgba(74, 122, 42, 0.20);
+
+    --accent-1: var(--doom-soft);
+    --accent-2: var(--doom-primary);
+    --accent-3: var(--doom-primary);
+    --accent-4: var(--doom-soft);
+    --accent-5: var(--doom-soft);
+
+    --accent-new: var(--doom-primary);
+
+    --online: #4a7a2a;
+    --dnd: #5a2a2a;
+    --idle: #7a6a2a;
+    --streaming: #306800;
+    --offline: #1a1a1a;
+
+    --border-light: rgba(48, 104, 0, 0.12);
+    --border: rgba(48, 104, 0, 0.18);
+    --border-hover: rgba(74, 122, 42, 0.35);
+}

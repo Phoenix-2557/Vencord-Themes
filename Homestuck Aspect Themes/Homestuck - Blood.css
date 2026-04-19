@@ -1,0 +1,69 @@
+ /**
+ * @name Homestuck Aspects: Blood
+ * @description Blood Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Blood
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+}
+
+:root {
+
+    --colors: on;
+
+    --blood-deep-0: #120805;
+    --blood-deep-1: #1a0e0a;
+    --blood-deep-2: #0f0705;
+
+    --blood-primary: #7a1c16;
+    --blood-secondary: #a22a22;
+    --blood-soft: #c56a5f;
+
+    --blood-aura: rgba(160, 40, 30, 0.18);
+
+    --text-0: var(--blood-deep-1);
+    --text-1: #f3e7e5;
+    --text-2: #ddc7c3;
+    --text-3: #b88f88;
+    --text-4: #7a5a55;
+    --text-5: #4a3330;
+
+    --bg-1: var(--blood-deep-1);
+    --bg-2: var(--blood-deep-2);
+    --bg-3: var(--blood-deep-0);
+    --bg-4: #0f0705;
+
+    --hover: rgba(122, 28, 22, 0.10);
+    --active: rgba(162, 42, 34, 0.14);
+    --active-2: rgba(162, 42, 34, 0.20);
+
+    --accent-1: var(--blood-soft);
+    --accent-2: var(--blood-primary);
+    --accent-3: var(--blood-primary);
+    --accent-4: var(--blood-secondary);
+    --accent-5: var(--blood-secondary);
+
+    --online: #9c3a32;
+    --dnd: #b84040;
+    --idle: #b89a6a;
+    --offline: #2c2322;
+
+    --border-light: rgba(150, 70, 60, 0.12);
+    --border: rgba(160, 80, 70, 0.18);
+    --border-hover: rgba(200, 110, 100, 0.30);
+}

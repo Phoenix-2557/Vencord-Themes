@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Time
+ * @description Time Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Time
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --time-deep-0: #120606;
+    --time-deep-1: #1a0b0b;
+    --time-deep-2: #0f0505;
+
+    --time-primary: #8a2a22;
+    --time-secondary: #c24a2a;
+    --time-soft: #d38a6a;
+
+    --time-aura: rgba(160, 60, 40, 0.18);
+
+    --text-0: var(--time-deep-1);
+    --text-1: #f3e9e7;
+    --text-2: #ddc8c4;
+    --text-3: #b8928a;
+    --text-4: #7a5a52;
+    --text-5: #4a3330;
+
+    --bg-1: var(--time-deep-1);
+    --bg-2: var(--time-deep-2);
+    --bg-3: var(--time-deep-0);
+    --bg-4: #0f0505;
+
+    --hover: rgba(138, 42, 34, 0.10);
+    --active: rgba(194, 74, 42, 0.14);
+    --active-2: rgba(194, 74, 42, 0.20);
+
+    --accent-1: var(--time-soft);
+    --accent-2: var(--time-primary);
+    --accent-3: var(--time-primary);
+    --accent-4: var(--time-secondary);
+    --accent-5: var(--time-secondary);
+
+    --accent-new: var(--time-primary);
+
+    --online: #b45a3a;
+    --dnd: #c04a4a;
+    --idle: #b89a6a;
+    --streaming: #c24a2a;
+    --offline: #2a2322;
+
+    --border-light: rgba(150, 70, 60, 0.12);
+    --border: rgba(160, 80, 70, 0.18);
+    --border-hover: rgba(200, 110, 90, 0.30);
+}

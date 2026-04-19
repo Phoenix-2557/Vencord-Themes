@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Hope
+ * @description Hope Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Hope
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --hope-deep-0: #1a1600;
+    --hope-deep-1: #2a2400;
+    --hope-deep-2: #141000;
+
+    --hope-primary: #ffde55;
+    --hope-secondary: #fdfdfd;
+    --hope-soft: #fff5b3;
+
+    --hope-aura: rgba(255, 222, 85, 0.15);
+
+    --text-0: var(--hope-deep-1);
+    --text-1: #fffdf2;
+    --text-2: #fff5c9;
+    --text-3: #e6d48a;
+    --text-4: #bfa85a;
+    --text-5: #7a6a3a;
+
+    --bg-1: var(--hope-deep-1);
+    --bg-2: var(--hope-deep-2);
+    --bg-3: var(--hope-deep-0);
+    --bg-4: #141000;
+
+    --hover: rgba(255, 222, 85, 0.10);
+    --active: rgba(253, 253, 253, 0.14);
+    --active-2: rgba(255, 222, 85, 0.20);
+
+    --accent-1: var(--hope-soft);
+    --accent-2: var(--hope-primary);
+    --accent-3: var(--hope-primary);
+    --accent-4: var(--hope-secondary);
+    --accent-5: var(--hope-secondary);
+
+    --accent-new: var(--hope-primary);
+
+    --online: #ffde55;
+    --dnd: #c96b6b;
+    --idle: #c9b46a;
+    --streaming: #fdfdfd;
+    --offline: #2a2a2a;
+
+    --border-light: rgba(255, 222, 85, 0.12);
+    --border: rgba(255, 222, 85, 0.18);
+    --border-hover: rgba(255, 222, 85, 0.35);
+}

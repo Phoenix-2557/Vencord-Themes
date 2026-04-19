@@ -1,0 +1,130 @@
+ /**
+ * @name Homestuck Aspects: Breath
+ * @description Breath Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Breath
+ */
+
+/* ========================= */
+/* BASE IMPORTS              */
+/* ========================= */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+/* ========================= */
+/* FONT + LAYOUT SETTINGS    */
+/* ========================= */
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+
+    --gap: 12px;
+    --divider-thickness: 4px;
+    --border-thickness: 2px;
+}
+
+/* ========================= */
+/* BREATH SYSTEM             */
+/* ========================= */
+
+:root {
+
+    --colors: on;
+
+    /* DEPTH */
+    --breath-deep-0: #0b0f14;
+    --breath-deep-1: #111824;
+    --breath-deep-2: #0a111a;
+
+    --breath-neutral: #2b3642;
+
+    /* CORE COLORS */
+    --breath-primary: #5a86c8;
+    --breath-secondary: #8fb3e6;
+    --breath-soft: #c9dcf2;
+
+    /* ATMOSPHERE */
+    --breath-aura: rgba(140, 180, 230, 0.18);
+
+    /* TEXT */
+    --text-0: var(--breath-deep-1);
+    --text-1: #e8f0ff;
+    --text-2: #cfdcf0;
+    --text-3: #a8b9d1;
+    --text-4: #6f8196;
+    --text-5: #3e4c5c;
+
+    /* BACKGROUNDS */
+    --bg-1: var(--breath-deep-1);
+    --bg-2: var(--breath-deep-2);
+    --bg-3: var(--breath-deep-0);
+    --bg-4: #0a1018;
+
+    --bg-floating: var(--breath-neutral);
+
+    --hover: rgba(90, 134, 200, 0.10);
+    --active: rgba(143, 179, 230, 0.14);
+    --active-2: rgba(143, 179, 230, 0.20);
+    --message-hover: var(--hover);
+
+    /* ACCENTS */
+    --accent-1: var(--breath-soft);
+    --accent-2: var(--breath-primary);
+    --accent-3: var(--breath-primary);
+    --accent-4: var(--breath-secondary);
+    --accent-5: var(--breath-secondary);
+
+    --accent-new: var(--breath-primary);
+
+    /* STATUS */
+    --online: #6f9ed6;
+    --dnd: #c96b6b;
+    --idle: #c9b46a;
+    --streaming: #8fb3e6;
+    --offline: #2b3642;
+
+    /* BORDERS */
+    --border-light: rgba(120, 150, 200, 0.12);
+    --border: rgba(120, 150, 200, 0.18);
+    --border-hover: rgba(160, 190, 230, 0.35);
+    --button-border: rgba(120, 150, 200, 0.15);
+}
+
+/* ========================= */
+/* UI EFFECTS                */
+/* ========================= */
+
+button,
+[class*="icon"],
+[class*="interactive"] {
+    filter: drop-shadow(0 0 4px rgba(90, 134, 200, 0.25));
+}
+
+button:hover,
+[class*="icon"]:hover,
+[class*="interactive"]:hover {
+    filter: drop-shadow(0 0 6px rgba(143, 179, 230, 0.35));
+}
+
+/* ========================= */
+/* BACKGROUND FIX            */
+/* ========================= */
+
+.visual-refresh .bg__960e4,
+.visual-refresh .container__01ae2 {
+    background: var(--breath-deep-0);
+}

@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Void
+ * @description Void Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Void
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --void-deep-0: #001022;
+    --void-deep-1: #020a1a;
+    --void-deep-2: #000714;
+
+    --void-primary: #1b3f6a;
+    --void-secondary: #2f6fb3;
+    --void-soft: #6f8fb8;
+
+    --void-aura: rgba(40, 90, 140, 0.18);
+
+    --text-0: var(--void-deep-1);
+    --text-1: #e7eef7;
+    --text-2: #c9d6e6;
+    --text-3: #9fb2c7;
+    --text-4: #6b8096;
+    --text-5: #3a4a5c;
+
+    --bg-1: var(--void-deep-1);
+    --bg-2: var(--void-deep-2);
+    --bg-3: var(--void-deep-0);
+    --bg-4: #000714;
+
+    --hover: rgba(27, 63, 106, 0.10);
+    --active: rgba(47, 111, 179, 0.14);
+    --active-2: rgba(47, 111, 179, 0.20);
+
+    --accent-1: var(--void-soft);
+    --accent-2: var(--void-primary);
+    --accent-3: var(--void-primary);
+    --accent-4: var(--void-secondary);
+    --accent-5: var(--void-secondary);
+
+    --accent-new: var(--void-primary);
+
+    --online: #4f78a8;
+    --dnd: #a85a6a;
+    --idle: #a88a5a;
+    --streaming: #2f6fb3;
+    --offline: #1a2533;
+
+    --border-light: rgba(60, 100, 150, 0.12);
+    --border: rgba(70, 120, 170, 0.18);
+    --border-hover: rgba(110, 160, 210, 0.30);
+}

@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Rage
+ * @description Rage Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Rage
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --rage-deep-0: #0a0010;
+    --rage-deep-1: #14001f;
+    --rage-deep-2: #0b0014;
+
+    --rage-primary: #520c61;
+    --rage-secondary: #9c4dad;
+    --rage-soft: #c48bd6;
+
+    --rage-aura: rgba(156, 77, 173, 0.15);
+
+    --text-0: var(--rage-deep-1);
+    --text-1: #f6eaff;
+    --text-2: #e3c9f7;
+    --text-3: #c79fd8;
+    --text-4: #8f6aa6;
+    --text-5: #5a3a66;
+
+    --bg-1: var(--rage-deep-1);
+    --bg-2: var(--rage-deep-2);
+    --bg-3: var(--rage-deep-0);
+    --bg-4: #0b0014;
+
+    --hover: rgba(156, 77, 173, 0.10);
+    --active: rgba(196, 139, 214, 0.14);
+    --active-2: rgba(196, 139, 214, 0.20);
+
+    --accent-1: var(--rage-soft);
+    --accent-2: var(--rage-primary);
+    --accent-3: var(--rage-primary);
+    --accent-4: var(--rage-secondary);
+    --accent-5: var(--rage-secondary);
+
+    --accent-new: var(--rage-primary);
+
+    --online: #9c4dad;
+    --dnd: #c96b6b;
+    --idle: #c9a26a;
+    --streaming: #c48bd6;
+    --offline: #2a1a2a;
+
+    --border-light: rgba(156, 77, 173, 0.12);
+    --border: rgba(156, 77, 173, 0.18);
+    --border-hover: rgba(196, 139, 214, 0.35);
+}

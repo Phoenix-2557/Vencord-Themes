@@ -1,0 +1,74 @@
+/**
+ * @name Homestuck Aspects: Mind
+ * @description Mind Aspect colored theme from Homestuck
+ * @author refact0r + Asteria 
+ * @version 2.0 - Mind
+ */
+
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'asciid';
+    font-style: normal;
+    font-weight: 400;
+    src:
+        local('asciid'),
+        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+}
+
+body {
+    --font: 'Inconsolata';
+    --code-font: 'Inconsolata';
+    font-weight: 300;
+    letter-spacing: -0.05ch;
+}
+
+:root {
+
+    --colors: on;
+
+    --mind-deep-0: #001a12;
+    --mind-deep-1: #003a2b;
+    --mind-deep-2: #00261c;
+
+    --mind-primary: #00923d;
+    --mind-secondary: #06ffc9;
+    --mind-soft: #7fffe0;
+
+    --mind-aura: rgba(6, 255, 201, 0.15);
+
+    --text-0: var(--mind-deep-1);
+    --text-1: #eafff7;
+    --text-2: #c9f7ea;
+    --text-3: #9fd8c8;
+    --text-4: #6aa896;
+    --text-5: #3c5f55;
+
+    --bg-1: var(--mind-deep-1);
+    --bg-2: var(--mind-deep-2);
+    --bg-3: var(--mind-deep-0);
+    --bg-4: #00140f;
+
+    --hover: rgba(0, 146, 61, 0.10);
+    --active: rgba(6, 255, 201, 0.14);
+    --active-2: rgba(6, 255, 201, 0.20);
+
+    --accent-1: var(--mind-soft);
+    --accent-2: var(--mind-primary);
+    --accent-3: var(--mind-primary);
+    --accent-4: var(--mind-secondary);
+    --accent-5: var(--mind-secondary);
+
+    --accent-new: var(--mind-primary);
+
+    --online: #06ffc9;
+    --dnd: #c96b6b;
+    --idle: #c9b46a;
+    --streaming: #06ffc9;
+    --offline: #2a2a2a;
+
+    --border-light: rgba(6, 255, 201, 0.12);
+    --border: rgba(6, 255, 201, 0.18);
+    --border-hover: rgba(6, 255, 201, 0.35);
+}
